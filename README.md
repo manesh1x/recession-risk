@@ -1,4 +1,4 @@
-# recession-risk
+![recession-risk](docs/header.png)
 
 [![tests](https://github.com/manesh1x/recession-risk/actions/workflows/test.yml/badge.svg)](https://github.com/manesh1x/recession-risk/actions/workflows/test.yml)
 
@@ -32,6 +32,13 @@ pytest
 The results above use a fixed data file that ends in 2009, so anyone can reproduce them. `refresh` saves current data separately, and `now` uses it. A GitHub Action is set to refresh it every month.
 
 ## How it works
+
+```mermaid
+flowchart LR
+    D[Inflation, unemployment,<br/>spending] --> F[Six signals]
+    F --> T[Train on settled<br/>quarters only]
+    T --> P[Forecast one quarter] --> N[Move forward<br/>and repeat] --> T
+```
 
 1. `data.py` loads quarterly data and marks recessions using the official NBER dates.
 2. `features.py` builds six signals, such as how far unemployment has risen from its one-year low.
