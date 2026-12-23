@@ -1,5 +1,7 @@
 # recession-risk
 
+[![tests](https://github.com/manesh1x/recession-risk/actions/workflows/test.yml/badge.svg)](https://github.com/manesh1x/recession-risk/actions/workflows/test.yml)
+
 Estimates the chance of a US recession within a year from three things: inflation, unemployment and consumer spending.
 
 ![Forecast against actual recessions](docs/backtest.png)
