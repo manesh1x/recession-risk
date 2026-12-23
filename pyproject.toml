@@ -1,0 +1,18 @@
+[project]
+name = "recession-risk"
+version = "0.1.0"
+description = "Recession forecasts from inflation, unemployment and consumer spending, tested walk-forward"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest", "scikit-learn", "ruff"]
+
+[tool.setuptools]
+packages = ["recession_risk"]
+
+[tool.ruff]
+line-length = 140
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
